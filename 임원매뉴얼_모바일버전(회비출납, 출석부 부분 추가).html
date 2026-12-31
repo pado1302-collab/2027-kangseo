@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>서울강서교회 임원 매뉴얼 2027</title>
+<meta name="claude:search" content="서울강서교회 임원(회장, 교구장, 구역장, 조장 등)이 직분별 업무와 모임 인도 요령, 심방·전도 지침을 휴대폰으로 빠르게 찾아보는 모바일 매뉴얼입니다. 상단 탭으로 방향, 직분, 모임, 심방 영역을 오가며 모임 체크리스트를 확인합니다. 남색과 금색의 소책자 느낌입니다. 임원 핸드북, 포켓 가이드라고도 부릅니다.">
+<style>
+:root{--bg:#FBFAF6;--card:#fff;--ink:#1F2937;--mute:#6B7280;--line:#E3DECF;--navy:#1F3A5F;--gold:#B8893B;--green:#3E6B5A;--wine:#8A3B4A;--tint:#F6F1E6;--head:#1F3A5F;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151D;--card:#18202C;--ink:#E5E9F0;--mute:#9AA5B5;--line:#2A3444;--navy:#8FB0E0;--gold:#D9AE63;--green:#7FBFA6;--wine:#D98A99;--tint:#1E2733;--head:#C9D8F0}}
+:root[data-theme="dark"]{--bg:#10151D;--card:#18202C;--ink:#E5E9F0;--mute:#9AA5B5;--line:#2A3444;--navy:#8FB0E0;--gold:#D9AE63;--green:#7FBFA6;--wine:#D98A99;--tint:#1E2733;--head:#C9D8F0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--green:#7FBFA6}}
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%}
+header{padding:22px 18px 14px;background:var(--navy);color:#fff}
+:root[data-theme="dark"] header,:root:not([data-theme="light"]) header{}
+header h1{margin:0;font:700 26px/1.25 "Noto Serif KR","AppleMyungjo","Batang",serif}
+header p{margin:4px 0 0;font-size:14px;opacity:.85}
+header .verse{margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.3);font:700 14px/1.6 "Noto Serif KR","AppleMyungjo","Batang",serif;color:#F0D9A8}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:var(--bg);border-bottom:1px solid var(--line)}
+nav button{flex:0 0 auto;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px "Noto Sans KR",sans-serif;padding:8px 14px;border-radius:999px;min-height:44px}
+nav button[aria-selected="true"]{background:var(--c);border-color:var(--c);color:#fff}
+main{padding:14px 14px 60px;max-width:640px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;margin:0 0 12px}
+summary{cursor:pointer;list-style:none;padding:13px 14px;font:700 18px/1.4 "Noto Sans KR",sans-serif;color:var(--head);display:flex;justify-content:space-between;align-items:center;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary small{font:400 13px "Noto Sans KR";color:var(--mute);margin-left:8px}
+summary::after{content:"＋";color:var(--c);font-size:20px}
+details[open] summary::after{content:"－"}
+ol,ul{margin:0;padding:0 14px 12px 14px;list-style:none;counter-reset:n}
+li{position:relative;padding:8px 0 8px 32px;border-top:1px solid var(--line)}
+ol li{counter-increment:n}
+ol li::before{content:counter(n);position:absolute;left:0;top:10px;width:23px;height:23px;border-radius:50%;background:var(--c);color:#fff;font:700 13px/23px "Noto Sans KR";text-align:center}
+li small{display:block;color:var(--mute);font-size:14px}
+.chk li{padding-left:36px;cursor:pointer;min-height:44px}
+.chk li::before{content:"";position:absolute;left:0;top:11px;width:22px;height:22px;border:2px solid var(--c);border-radius:5px}
+.chk li.on{color:var(--mute);text-decoration:line-through}
+.chk li.on::before{background:var(--c);box-shadow:inset 0 0 0 3px var(--card)}
+.note{background:var(--tint);border-left:4px solid var(--c);border-radius:6px;padding:12px 14px;margin:0 0 12px}
+.goal{font:700 21px/1.4 "Noto Serif KR","AppleMyungjo","Batang",serif;color:var(--head)}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 14px 40px}
+</style>
+</head>
+<body>
+<header><h1>임원 매뉴얼</h1><p>서울강서교회 2027</p><div class="verse">그러므로 이제는 여호와를 경외하며 성실과 진정으로 그를 섬길 것이라 (수 24:14)</div></header>
+<nav id="nav" role="tablist"></nav>
+<main id="main"></main>
+<footer>화면을 홈 화면에 추가해 두면 앱처럼 바로 열 수 있어요.</footer>
+<script>
+var N='var(--navy)',G='var(--gold)',R='var(--green)',W='var(--wine)';
+var D=[
+{id:'a',n:'방향',c:N,s:[
+ {t:'목표',x:'goal',h:'하나님의 영광을 위함 <small>고전 10:31</small>'},
+ {t:'방향',h:'<b>안으로 · 질적 성장</b><br>사랑으로 성령의 하나 되게 하심을 지킴 (엡 4:13)<br><b>밖으로 · 양적 성장</b><br>전도로 구원받은 사람을 날마다 더하게 함 (행 2:47)',x:'note'},
+ {t:'교제',l:['교회가 주 안에서 하나 되는 것이 기본 틀','기본 틀 안에서 구역·회별·부서 특성에 맞게 자율적으로 성도를 돌봄','새신자가 부담 없이 참석·동화되는 분위기','모든 모임에 성도가 참석하도록 적극 독려']},
+ {t:'봉사',c:G,l:['교회 우선의 원칙을 철저히 지킴','개인 〈 구역 〈 교구 〈 교회 전체 순으로 우선','작은 봉사도 기회가 골고루 돌아가도록 배려']},
+ {t:'전도',c:W,l:['전 성도 1인 1명 이상 전도, 구역 식구 증가 목표로 협력','대집회·오전집회 및 교구/회별/부서 집회에 가능하면 모두 동참','연간 전도집회 계획을 확인하고 기도하며 힘씀']}]},
+{id:'b',n:'직분별 업무',c:R,s:[
+ {t:'회장',l:['회원과 상시 교제·연락 유지','연간 운영 계획, 각종 행사 계획·진행','회원 제반 사항을 전도인과 수시 협의','정기·임시 모임 시 교제 진행','회의 주관, 회계 관리 감독, 임원 관리']},
+ {t:'부회장 / 총무',l:['회장 보좌, 부재 시 업무 대행 (부회장 부재 시 총무)','회원 교제·연락 내용을 회장과 수시 교제','대내외 행사 계획 및 진행','재정 문제는 회계와 협의']},
+ {t:'회계',l:['헌금 봉투 관리 및 정산','수입·지출 장부 정리·관리','회장·부회장·총무와 예산 협의·편성, 정기 회계 보고']},
+ {t:'서기',l:['회의 내용 정보 관리 및 회람','출석 현황 파악, 주요 교제 내용 기록·관리','부회장·총무 업무 보조, 공문 확인·회람']},
+ {t:'교구장',l:['교구모임·임원모임·형제모임 등 모든 교구 모임 인도','교구 집회/행사/심방 기획·주관 (담당전도인과 협의)','교회·교구 행사 전달사항을 구역장에게 연락','구역장과 상시 교제 (봉사회 활성화에 더 관심)','교구 모임 출석·회의록 작성 (선임구역장 대행 가능)','타 교구 집회 시 형제자매와 함께 기도·동참 권장','교구 애경사는 전도인·봉사회장·교회 사무실에 연락 <small>애사: 장례 준비·봉사 일정 수립·추진</small>']},
+ {t:'교구조장',l:['교회·교구 행사 전달사항을 각 조장에게 연락','집회/행사/심방 예산 수립·추진, 분기별 회계 보고','조장들과 함께 성도를 살핌','교구장과 긴밀한 협력']},
+ {t:'부구역장',l:['구역장과 교제, 모임 준비 (자리정돈·연락)','구역 심방 시 구역장과 동반','구역장 부재 시 업무 대행','구역/봉사회 회비 출납, 분기별 보고','구역모임 출석 체크·관리']},
+ {t:'구역장',l:['구역모임 인도, 구역 모든 업무 총괄 (조 포함)','구역원 제반 사항을 전도인과 연계해 살핌','모임 준비·인도 (모임 계획서 작성)','구역임원·구역원 교제로 사정 파악','모임 일정·장소(주소) 연락, 참여 독려','전국 교회 행사 참석 독려 (수양회·수련회·행사봉사)','전출입·새로 구원받은 성도 신상을 전도인·교회 사무실에 연락','심방 계획·추진을 전도인·교구장에 연락','구역 애경사 시 교구장·전도인에 연락','봉사회·청년회 신앙을 살피고 수시 교제','교회 광고를 빠짐없이 전달','부서 봉사 가능자 파악해 전도인과 교제','구역원 출석 현황을 봉사회실에 준비된 출석부에 기재']},
+ {t:'조장',l:['조모임 인도, 구역장과 긴밀한 협력','구역 자매 신앙을 파악해 전도인과 함께 살핌','모임일정·행사·애경사 알리고 봉사 참여 독려','전출입·새 성도를 구역장·전도인에 연락','심방 계획·추진을 전도인·구역장에 보고']},
+ {t:'부조장',l:['조장 부재 시 대행','조 회비 출납, 분기별 보고','조장과 모임 준비·연락·심방','조모임 출석 체크·관리']}]},
+{id:'c',n:'신앙 · 모임',c:G,s:[
+ {t:'모임 전 · 중 · 후 체크',x:'chk',l:['<b>전</b> 기도로 하나님께 의탁','<b>전</b> 연락망으로 참석 권유, 간단한 교제','<b>전</b> 지난 불참자에게 더 관심','<b>전</b> 광고는 꼭 필요한 것만 짧게','<b>전</b> 간식 미리 준비','<b>중</b> 간증하는 분에게 집중 (눈·얼굴)','<b>중</b> 휴대폰 무음, 간증 평가 삼가기','<b>중</b> 회비는 모임 중간에 걷지 않기','<b>후</b> 다음날 전화 교제 (새신자·필요 성도)','<b>후</b> 불참자 연락, 출석은 그 주 안에 마무리']},
+ {t:'임원의 개인 신앙관리',o:1,l:['부지런함 <small>대하 29:11</small>','성경 읽고 묵상, 말씀 잘 들음 <small>행 20:32</small>','기도 <small>빌 4:6-7</small>','교제에 충실 <small>몬 1:6</small>','전도에 힘씀 <small>행 20:24</small>','헌금 생활에 본이 됨 <small>눅 16:11</small>']},
+ {t:'모임 시작 전',l:['먼저 하나님께 의탁하고 모임을 주관해 주시길 기도','연락망으로 참석 권유, 시작 전 간단히 교제','지난 모임 불참자에게 더 관심·연락','광고는 사전 점검, 꼭 필요한 것만 시간 최대 단축','간식은 미리 준비 (말씀 중간에는 놓지 않음)','어린 자녀는 별도 공간에서 돌봄']},
+ {t:'모임 중',l:['간증을 주의 깊게 듣고(필기 권장) 필요 시 임원과 교제 후 대책 실천, 어려운 일은 전도인과 교제','진행자는 간증하는 분에게 집중 (눈·얼굴 보기)','휴대폰은 무음 또는 전원 끔','중간에 성도가 들어와도 간증하는 분에게 이목 집중','진행자는 말을 적게, 간증에 대한 평은 삼감','새로 나온 성도는 먼저 된 성도 간증을 들은 뒤 중간·후반에 소개 (사전 부탁)','간증을 자연스럽게 유도','말주변 없는 분은 기다리거나 도와줌','회비는 모임 전·후에 거출 (중간에 걷지 않음)','필요 시 비슷한 경험의 승리 간증 부탁','길거나 덕이 안 되는 간증은 양해 구해 마무리','새로 나온 분·성도 애경사는 사전에 파악해 소개·광고','간증 듣고 싶은 분은 사전에 부탁해 준비']},
+ {t:'모임 후',l:['모임 내용 점검·반성 (구역 임원 모임에서 재점검)','교제 필요한 성도는 다음날 전화 후 전도인과 연결','새로 나온 성도는 다음날 전화, 계속 참석하도록 유도','불참자에게 문자·카톡·전화로 불참 이유 확인','출석 체크는 모임이 진행된 주 내에 마무리']},
+ {t:'주의사항',c:W,l:['골고루 간증하도록 유도 <small>권장 10~15분</small>','진행자는 장황하지 않게, 가르치는 형식 지양','존댓말 진행, 억지로 간증시키지 않음','성경 질문은 전도인이 답하도록 유도','성경 토론식·특정 주제 간증 요구 지양','특정 형제/자매와 편중된 교제 금지','광고는 맨 나중에 (시간 부족 시 서면 대체)','정해진 시간에 마침, 모임 후 교제는 자율']},
+ {t:'모임 시간',x:'note',h:'구역모임 <b>오후 7:30~9:30</b><br>조모임 <b>오전 10:00~12:00</b>'}]},
+{id:'d',n:'심방 · 전도',c:W,s:[
+ {t:'심방',sub:'마 25:35-40',l:['구역 자체 심방은 구역 임원·자기 구역 성도와 함께','새신자 / 어려운 성도 / 불참 성도에게 특별히 관심','특별한 경우 외 피심방자 양해를 구함 (사전 연락 필수)','치우치거나 짐작하지 말고 먼저 충분히 들음','책망·지적 금지, 심령을 강하게 하고 용기를 줌','선물은 피심방자가 부담스럽지 않게','어렵고 중요한 문제는 전도인과 함께 해결']},
+ {t:'상담',l:['교회당에 오게 하는 것이 원칙, 부득이한 경우만 방문','임원이 먼저 전도인에게 연락해 일정 조정']},
+ {t:'전도집회 인도 시',l:['집회 전 기도 명단 작성, 기간 중 매일 출석 파악','임원이 먼저 충분히 교제하고 계획','찬송은 말씀 주제에 맞는 곡을 힘 있게','상담 신청은 가능하면 임원을 통해 전도인에게']},
+ {t:'새신자 참석 시',l:['신상을 작성해 전도인·교회 사무실에 전달','구원받으면 곧바로 제자교육부 수강 독려','구역 편성 시 해당 임원이 빠른 시일 내 심방','신앙생활이 미진하면 꾸준한 관심·연락','주일 말씀을 함께 듣고 가급적 점심도 함께','주차에 어려움 없도록 안내']}]}
+];
+var nav=document.getElementById('nav'),main=document.getElementById('main'),cur=0;
+var store={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+function esc(s){return s}
+function render(){
+ var g=D[cur];
+ nav.innerHTML='';
+ D.forEach(function(d,i){var b=document.createElement('button');b.textContent=d.n;b.setAttribute('role','tab');b.setAttribute('aria-selected',i==cur);b.style.setProperty('--c',d.c);b.onclick=function(){cur=i;location.hash=d.id;render();window.scrollTo(0,0)};nav.appendChild(b)});
+ var h='';
+ g.s.forEach(function(s,si){
+  var c=s.c||g.c,st='style="--c:'+c+'"';
+  if(s.x=='goal'){h+='<div class="note" '+st+'><div class="goal">'+s.h+'</div></div>';return}
+  if(s.x=='note'){h+='<div class="note" '+st+'><b>'+s.t+'</b><br>'+s.h+'</div>';return}
+  var open=(g.id=='b'?si<1:true)||s.x=='chk';
+  h+='<details '+st+(open?' open':'')+'><summary><span>'+s.t+(s.sub?'<small>'+s.sub+'</small>':'')+'</span></summary>';
+  h+='<'+(s.x=='chk'?'ul class="chk"':'ol')+'>';
+  s.l.forEach(function(t,i){var k='k'+g.id+si+i,on=s.x=='chk'&&store.get(k)=='1';h+='<li'+(s.x=='chk'?' data-k="'+k+'"':'')+(on?' class="on"':'')+'>'+t+'</li>'});
+  h+='</'+(s.x=='chk'?'ul':'ol')+'></details>';
+ });
+ if(g.id=='c')h+='<div class="note" style="--c:var(--gold)">체크 표시는 이 기기에만 저장돼요. 모임이 끝나면 항목을 눌러 해제하세요.</div>';
+ main.innerHTML=h;
+ main.querySelectorAll('.chk li').forEach(function(li){li.onclick=function(){var on=li.classList.toggle('on');store.set(li.dataset.k,on?'1':'0')}});
+}
+var hh=location.hash.slice(1);D.forEach(function(d,i){if(d.id==hh)cur=i});
+window.addEventListener('hashchange',function(){var h=location.hash.slice(1);D.forEach(function(d,i){if(d.id==h&&i!=cur){cur=i;render()}})});
+render();
+</script>
+</body>
+</html>
